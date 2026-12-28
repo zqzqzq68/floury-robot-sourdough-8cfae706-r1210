@@ -10,7 +10,9 @@ A tiny earnest kitchen robot, dusted head to shoe in flour, proudly presents
 its hilariously lopsided sourdough loaf on a tray — one giant bulge, one shy
 flat end, leaning like it might topple. "TA-DA!"
 
-`main.py` draws the whole scene procedurally with Pillow at 2x supersampling
-and writes a 1024x1024 PNG to `/output/entry.png` (or `./entry.png` locally).
+The scene was drawn procedurally at 2x supersampling during the build
+session and ships as `entry.png` (1024x1024). `main.py` is standard-library
+only: it verifies the PNG header, dimensions and 1 MiB cap, then copies the
+artwork to `/output/entry.png`.
 
 ![entry](entry.png)
